@@ -1,4 +1,4 @@
-This document describes how to setup IFTTT so you can extend OctoPrint's functionality via IFTT.
+This document describes how to setup IFTTT so you can extend OctoPrint's functionality with IFTTT.
 
 ## IFTTT Account
 

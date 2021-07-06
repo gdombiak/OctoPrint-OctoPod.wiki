@@ -24,4 +24,4 @@ self.push_notification("My message goes here", image)
 
 ### Reminder
 
-OctoPod is an open source and free project. There is a cost for hosting OctoPod APNS services that is paid with the help of OctoPod sponsors. To keep costs low, we use the cheapest service that has important network, CPU and memory limitations. Be mindful when using this functionality to not exceed limits of the service. Of course, you are welcome to become a sponsor of the project. :)
+OctoPod is an open source and free project. There is a cost for hosting OctoPod APNS services that is paid with the help of OctoPod sponsors. To keep costs low, we use the cheapest service that has important network, CPU and memory limitations. Be mindful when using this functionality to not exceed limits of the service. Of course, you are welcome to become a sponsor of the project which will help go to a higher tier of the service with smaller limitations. :)

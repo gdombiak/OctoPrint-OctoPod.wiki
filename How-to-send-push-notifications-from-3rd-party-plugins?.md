@@ -12,14 +12,14 @@ if helpers and "apns_notification" in helpers:
 ```
 You can send notifications with just text or text and an image. The example below shows how you can use the exposed function to send just text.
 ```python
-self.push_notification("My message goes here")
+try: self.push_notification("My message goes here") except AttributeError: pass
 ```
 The example below shows how you would use the exposed function when you need to include an image besides text.
 ```python
 from PIL import Image
 
 image = self.image("http://octopi.local/webcam/?action=snapshot")
-self.push_notification("My message goes here", image)
+try: self.push_notification("My message goes here", image) except AttributeError: pass
 ```
 
 ### Reminder
